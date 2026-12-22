@@ -17,3 +17,7 @@ python3 -m http.server 8000
 ## Attribution
 
 Engineering examples link to public merged pull requests. Tiny Humans AI projects belong to their respective owners; this is Sanil’s personal site.
+
+## Typography
+
+Space Grotesk and IBM Plex Mono are self-hosted in `fonts/`. Font licenses are included beside the font files.

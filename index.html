@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f7f3">
+  <meta name="theme-color" content="#f6f0e5">
   <title>Sanil Jain — AI Harness Engineer</title>
   <meta name="description" content="I build and optimize AI agent harnesses at Tiny Humans AI, and build tools that put AI capabilities in everyone’s hands. Selected engineering work and personal projects by Sanil Jain.">
   <link rel="canonical" href="https://jainsanil18.github.io/">
@@ -14,13 +14,16 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:creator" content="@sanil_022">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/space-grotesk-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
+  <div class="ambient-grid" aria-hidden="true"></div>
   <a class="skip" href="#main">Skip to content</a>
   <div class="page">
     <header class="site-header">
-      <a class="wordmark" href="#main" aria-label="Sanil Jain, home">SJ<span aria-hidden="true">.</span></a>
+      <a class="wordmark" href="#main" aria-label="Sanil Jain, home"><span class="brand-icon" aria-hidden="true">SJ</span><span class="brand-name">SANIL JAIN<span class="brand-sub">AI HARNESSES / HUMAN POSSIBILITIES</span></span></a>
       <nav aria-label="Main navigation">
         <a href="#engineering">Engineering</a>
         <a href="#projects">Projects</a>
@@ -30,19 +33,57 @@
 
     <main id="main">
       <section class="intro" aria-labelledby="name">
-        <p class="eyebrow">AI harness engineering</p>
-        <h1 id="name">Sanil Jain<span class="accent">.</span></h1>
-        <p class="intro-line">I build and optimize AI agent harnesses at <a href="https://github.com/tinyhumansai">Tiny Humans AI</a>.</p>
-        <p class="intro-detail">Reliable execution. Better memory. Tools that work. Evaluations that show what needs to change.</p>
-        <div class="intro-links">
-          <a class="primary-link" href="#engineering">Explore my work <span aria-hidden="true">↘</span></a>
-          <a href="https://x.com/sanil_022">Follow on X <span aria-hidden="true">↗</span></a>
+        <div class="hero-heading"><span class="hero-marker"><span aria-hidden="true">+</span> A HUMAN BUILDING WITH AI</span><span class="hero-index">EST. ON EARTH</span></div>
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow">AI harness builder &amp; optimizer</p>
+            <h1 id="name">SANIL<br>JAIN<span class="cursor" aria-hidden="true">.</span></h1>
+            <p class="intro-line">I build and optimize AI agent harnesses at <a href="https://github.com/tinyhumansai">Tiny Humans AI</a>.</p>
+            <p class="intro-detail">Reliable execution. Better memory. Tools that work. Evaluations that show what needs to change.</p>
+            <div class="intro-links">
+              <a class="primary-link" href="#engineering">Explore my work <span aria-hidden="true">↗</span></a>
+              <a class="secondary-link" href="https://x.com/sanil_022">Find me on X <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="harness-art" aria-hidden="true">
+            <div class="art-header"><span>THE HARNESS LAYER</span><span>◈</span></div>
+            <svg class="orbital" viewBox="0 0 460 410" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <pattern id="art-grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" stroke="#4a7795" stroke-opacity=".1"/></pattern>
+                <radialGradient id="orb-glow"><stop stop-color="#e8f1ed" stop-opacity=".12"/><stop offset="1" stop-color="#e8f1ed" stop-opacity="0"/></radialGradient>
+                <clipPath id="sphere-clip"><circle cx="230" cy="205" r="109"/></clipPath>
+              </defs>
+              <path fill="url(#art-grid)" d="M0 0h460v410H0z"/>
+              <circle cx="230" cy="205" r="169" fill="url(#orb-glow)"/>
+              <path d="M230 32v346M43 205h374" stroke="#4a7795" stroke-opacity=".22" stroke-dasharray="3 6"/>
+              <circle cx="230" cy="205" r="146" stroke="#365e7b" stroke-opacity=".22" stroke-dasharray="2 9"/>
+              <circle cx="230" cy="205" r="109" fill="#9fc4db" fill-opacity=".55" stroke="#365e7b"/>
+              <g clip-path="url(#sphere-clip)" stroke="#365e7b" stroke-opacity=".62">
+                <ellipse cx="230" cy="205" rx="77" ry="109"/><ellipse cx="230" cy="205" rx="34" ry="109"/>
+                <ellipse cx="230" cy="205" rx="109" ry="34"/><ellipse cx="230" cy="205" rx="109" ry="77"/>
+                <path d="M121 205h218M230 96v218"/>
+                <path d="M130 161h200M130 249h200M160 119h140M160 291h140" stroke-opacity=".4"/>
+              </g>
+              <ellipse cx="230" cy="205" rx="179" ry="49" transform="rotate(-31 230 205)" stroke="#bc6349" stroke-width="3"/>
+              <ellipse cx="230" cy="205" rx="163" ry="42" transform="rotate(39 230 205)" stroke="#365e7b" stroke-opacity=".35"/>
+              <circle cx="81" cy="283" r="4" fill="#bc6349"/><circle cx="369" cy="121" r="5" fill="#bc6349"/>
+              <circle cx="230" cy="96" r="4" fill="#365e7b"/><circle cx="308" cy="282" r="4" fill="#365e7b"/>
+              <g stroke="#365e7b" stroke-opacity=".6"><path d="M76 83h32m-16-16v32M351 322h32m-16-16v32"/></g>
+              <g font-family="monospace" font-size="10" letter-spacing="1.5" fill="#365e7b">
+                <text x="34" y="49">CONTEXT</text><text x="359" y="49">TOOLS</text>
+                <text x="34" y="372">MEMORY</text><text x="360" y="372">EVALS</text>
+              </g>
+              <g stroke="#537992"><path d="M34 60h46l40 40M397 60h-36l-25 27M34 354h41l25-25M399 354h-31l-20-20"/></g>
+            </svg>
+            <div class="art-footer"><span>MODEL CAPABILITY</span><span class="art-arrow">→</span><span>REAL-WORLD ACTION</span></div>
+          </div>
         </div>
+        <div class="hero-bottom"><span>BUILD / MEASURE / IMPROVE</span><span>RUST · AGENTS · EVALUATIONS</span></div>
       </section>
 
       <section id="engineering" class="section" aria-labelledby="engineering-title">
         <div class="section-label"><span class="section-number">01</span><p>At Tiny Humans AI</p></div>
-        <h2 id="engineering-title">Making agents more dependable.</h2>
+        <h2 id="engineering-title">BETTER HARNESSES.<br><span>MORE DEPENDABLE AGENTS.</span></h2>
         <p class="section-intro">I work on the software around the model: the runtime, tools, memory, and feedback that help an agent complete a task. Here are a few contributions, with the implementation and evidence attached.</p>
 
         <div class="contributions">
@@ -72,7 +113,7 @@
 
       <section id="projects" class="section" aria-labelledby="projects-title">
         <div class="section-label"><span class="section-number">02</span><p>Personal projects</p></div>
-        <h2 id="projects-title">AI capabilities.<br>In everyone’s hands.</h2>
+        <h2 id="projects-title">AI CAPABILITIES.<br><span>IN EVERYONE’S HANDS.</span></h2>
         <p class="section-intro">I build tools that let people do more with AI, regardless of their technical background. Software is the interface. What people can do with it is the point.</p>
 
         <div class="projects">
@@ -101,19 +142,19 @@
 
       <section class="section accounts" aria-labelledby="accounts-title">
         <div class="section-label"><span class="section-number">03</span><p>Across GitHub</p></div>
-        <h2 id="accounts-title">Two accounts. One body of work.</h2>
+        <h2 id="accounts-title">TWO ACCOUNTS.<br><span>ONE BODY OF WORK.</span></h2>
         <p>My personal projects live across both accounts. Most of my Tiny Humans AI contributions and recent engineering activity are on <a href="https://github.com/sanil-23">@sanil-23</a>. This site lives with my personal account, <a href="https://github.com/jainsanil18">@jainsanil18</a>, and brings the work together.</p>
         <p class="previously">Previously: agent orchestration and SDKs at <a href="https://github.com/DPSN-org/deepsense">DPSN</a>, and real-time voice at <a href="https://github.com/talker-network">Talker Network</a>.</p>
       </section>
 
       <section id="contact" class="section contact" aria-labelledby="contact-title">
         <p class="eyebrow">Let’s talk</p>
-        <h2 id="contact-title">Building something with agents?</h2>
+        <h2 id="contact-title">LET’S BUILD<br><span>WHAT COMES NEXT.</span></h2>
         <p>I’m interested in harness design, evaluations, memory, and making AI useful to more people.</p>
         <div class="contact-links"><a href="mailto:jainsanil18@gmail.com">Email me <span aria-hidden="true">↗</span></a><a href="https://x.com/sanil_022">Find me on X <span aria-hidden="true">↗</span></a></div>
       </section>
     </main>
-    <footer class="site-footer"><span>Sanil Jain</span><a href="https://github.com/jainsanil18/jainsanil18.github.io">View this site’s source <span aria-hidden="true">↗</span></a></footer>
+    <footer class="site-footer"><span>SANIL JAIN <span aria-hidden="true">/</span> HUMAN, BUILDING WITH AI.</span><a href="#main">BACK TO TOP <span aria-hidden="true">↑</span></a></footer>
   </div>
 </body>
 </html>
