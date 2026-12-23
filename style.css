@@ -98,10 +98,12 @@ h3 a{text-decoration:none}
 .contact h2 span{color:var(--blue)}
 .contact p:not(.eyebrow){max-width:650px;color:#d0dfe7;font-size:16px;margin-bottom:23px}
 .contact-links{display:flex;flex-wrap:wrap;gap:13px}
-.contact-links a{display:inline-flex;align-items:center;justify-content:space-between;gap:38px;min-height:45px;padding:10px 18px;border:1px solid #b5cbda;border-radius:25px;font-size:12px;font-weight:600;text-decoration:none}
-.contact-links a:first-child{background:var(--coral);color:var(--ink);border-color:var(--coral)}
-.contact-links a:hover{background:var(--paper);border-color:var(--paper);color:var(--ink)}
-.contact a:focus-visible{outline-color:var(--coral)}
+.contact-links a,.contact-links button{display:inline-flex;align-items:center;justify-content:space-between;gap:38px;min-height:45px;padding:10px 18px;border:1px solid #b5cbda;border-radius:25px;font-size:12px;font-weight:600;text-decoration:none}
+.contact-links button{font-family:inherit;cursor:pointer}
+.contact-links button:first-child{background:var(--coral);color:var(--ink);border-color:var(--coral)}
+.contact-links a:hover,.contact-links button:hover{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+.copy-status{align-self:center;color:#d0dfe7;font-size:12px}
+.contact a:focus-visible,.contact button:focus-visible{outline-color:var(--coral)}
 .site-footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:23px 0 35px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;letter-spacing:.5px;color:var(--muted)}
 .site-footer>span>span{color:var(--rust);margin:0 8px}
 .site-footer a{text-decoration:none;padding:2px 0}
